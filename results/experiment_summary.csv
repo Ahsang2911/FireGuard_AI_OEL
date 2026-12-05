@@ -1,0 +1,4 @@
+layout,runs,routes_found,routes_differ,shortest_steps,risk_aware_steps,shortest_road_cost,risk_aware_road_cost,shortest_risk,risk_aware_risk,shortest_cells,risk_aware_cells,shortest_ms,risk_aware_ms,risk_reduction_percent
+Layout 1 - Open City,10,10,5,16.0,16.0,16.0,16.9,12.34,11.72,37.0,80.6,0.29,0.55,5.0
+Layout 2 - Maze City,10,10,5,54.0,54.0,78.0,78.0,46.3,46.26,64.0,64.0,0.37,0.34,0.1
+Layout 3 - Unreachable,10,0,0,,,,,,,94.0,94.0,0.55,0.55,

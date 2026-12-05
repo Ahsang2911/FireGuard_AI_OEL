@@ -1,0 +1,3 @@
+model,best_k,accuracy,macro_precision,macro_recall,macro_f1,roc_auc_macro_ovr,MAE,MSE,R2
+KNN risk classifier,21,0.583,0.635,0.52,0.53,0.831,,,
+KNN time regressor,15,,,,,,3.65,18.8,0.576

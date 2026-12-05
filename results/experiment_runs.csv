@@ -1,0 +1,31 @@
+layout,run,weather,emergency_type,time_of_day,route_found,routes_differ,shortest_steps,shortest_road_cost,shortest_risk,shortest_cells_checked,shortest_time_ms,risk_aware_steps,risk_aware_road_cost,risk_aware_risk,risk_aware_cells_checked,risk_aware_time_ms
+Layout 1 - Open City,1,Clear,Rescue,Evening,True,True,16.0,16.0,2.77,37,0.351,16.0,16.0,2.76,65,0.76
+Layout 1 - Open City,2,Clear,Building Fire,Afternoon,True,True,16.0,16.0,13.74,37,0.272,16.0,19.0,10.96,81,0.408
+Layout 1 - Open City,3,Fog,Rescue,Night,True,False,16.0,16.0,15.21,37,0.211,16.0,16.0,15.21,84,0.461
+Layout 1 - Open City,4,Rain,Building Fire,Afternoon,True,True,16.0,16.0,18.45,37,0.244,16.0,19.0,16.82,85,0.478
+Layout 1 - Open City,5,Clear,Rescue,Night,True,False,16.0,16.0,5.6,37,0.301,16.0,16.0,5.6,82,0.506
+Layout 1 - Open City,6,Storm,Rescue,Night,True,False,16.0,16.0,16.45,37,0.229,16.0,16.0,16.45,83,0.478
+Layout 1 - Open City,7,Clear,Gas Leak,Morning,True,True,16.0,16.0,7.5,37,0.397,16.0,19.0,5.82,84,0.48
+Layout 1 - Open City,8,Storm,Rescue,Afternoon,True,False,16.0,16.0,16.0,37,0.411,16.0,16.0,16.0,83,0.951
+Layout 1 - Open City,9,Clear,Vehicle Fire,Evening,True,True,16.0,16.0,5.18,37,0.216,16.0,16.0,5.06,74,0.364
+Layout 1 - Open City,10,Fog,Gas Leak,Night,True,False,16.0,16.0,22.47,37,0.237,16.0,16.0,22.47,85,0.597
+Layout 2 - Maze City,1,Clear,Rescue,Evening,True,False,54.0,78.0,15.49,64,0.336,54.0,78.0,15.49,64,0.334
+Layout 2 - Maze City,2,Clear,Building Fire,Afternoon,True,False,54.0,78.0,48.37,64,0.334,54.0,78.0,48.37,64,0.292
+Layout 2 - Maze City,3,Fog,Rescue,Night,True,True,54.0,78.0,56.36,64,0.301,54.0,78.0,56.35,64,0.285
+Layout 2 - Maze City,4,Rain,Building Fire,Afternoon,True,False,54.0,78.0,64.04,64,0.319,54.0,78.0,64.04,64,0.347
+Layout 2 - Maze City,5,Clear,Rescue,Night,True,False,54.0,78.0,22.86,64,0.789,54.0,78.0,22.86,64,0.639
+Layout 2 - Maze City,6,Storm,Rescue,Night,True,True,54.0,78.0,61.16,64,0.349,54.0,78.0,61.13,64,0.338
+Layout 2 - Maze City,7,Clear,Gas Leak,Morning,True,False,54.0,78.0,30.28,64,0.313,54.0,78.0,30.28,64,0.295
+Layout 2 - Maze City,8,Storm,Rescue,Afternoon,True,True,54.0,78.0,60.04,64,0.3,54.0,78.0,59.9,64,0.286
+Layout 2 - Maze City,9,Clear,Vehicle Fire,Evening,True,True,54.0,78.0,25.96,64,0.316,54.0,78.0,25.72,64,0.265
+Layout 2 - Maze City,10,Fog,Gas Leak,Night,True,True,54.0,78.0,78.49,64,0.311,54.0,78.0,78.42,64,0.333
+Layout 3 - Unreachable,1,Clear,Rescue,Evening,False,False,,,,94,0.513,,,,94,0.523
+Layout 3 - Unreachable,2,Clear,Building Fire,Afternoon,False,False,,,,94,0.711,,,,94,0.761
+Layout 3 - Unreachable,3,Fog,Rescue,Night,False,False,,,,94,0.465,,,,94,0.478
+Layout 3 - Unreachable,4,Rain,Building Fire,Afternoon,False,False,,,,94,0.607,,,,94,0.486
+Layout 3 - Unreachable,5,Clear,Rescue,Night,False,False,,,,94,0.473,,,,94,0.453
+Layout 3 - Unreachable,6,Storm,Rescue,Night,False,False,,,,94,0.478,,,,94,0.499
+Layout 3 - Unreachable,7,Clear,Gas Leak,Morning,False,False,,,,94,0.605,,,,94,0.513
+Layout 3 - Unreachable,8,Storm,Rescue,Afternoon,False,False,,,,94,0.509,,,,94,0.499
+Layout 3 - Unreachable,9,Clear,Vehicle Fire,Evening,False,False,,,,94,0.616,,,,94,0.737
+Layout 3 - Unreachable,10,Fog,Gas Leak,Night,False,False,,,,94,0.538,,,,94,0.556
